@@ -1,0 +1,129 @@
+:root {
+    --genai-bg: #07090f;
+    --genai-surface: #12151c;
+    --genai-border: #252a38;
+    --genai-green: #00ff88;
+    --genai-blue: #0088ff;
+}
+
+.genai-academy-activity-icon {
+    background: linear-gradient(135deg, var(--genai-green), var(--genai-blue));
+    color: transparent;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='currentColor' d='M12 2 2 7l10 5 8.2-4.1V15H22V7L12 2Zm-6 8.1V15c0 2.8 2.7 5 6 5s6-2.2 6-5v-4.9l-6 3-6-3Z'/%3E%3C/svg%3E") center / 18px 18px no-repeat;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='currentColor' d='M12 2 2 7l10 5 8.2-4.1V15H22V7L12 2Zm-6 8.1V15c0 2.8 2.7 5 6 5s6-2.2 6-5v-4.9l-6 3-6-3Z'/%3E%3C/svg%3E") center / 18px 18px no-repeat;
+}
+
+.genai-academy-view {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 280px;
+    color: var(--theia-foreground);
+    background: var(--genai-bg);
+}
+
+.genai-academy-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px;
+    border-bottom: 1px solid var(--genai-border);
+    background: linear-gradient(135deg, rgba(0, 255, 136, 0.07), rgba(0, 136, 255, 0.08));
+}
+
+.genai-academy-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.genai-academy-brand > span:last-child {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.genai-academy-brand strong {
+    color: #f8fafc;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.genai-academy-brand small {
+    margin-top: 3px;
+    color: #7dd3fc;
+    font-size: 8px;
+    letter-spacing: 1.2px;
+}
+
+.genai-academy-mark {
+    display: grid;
+    place-items: center;
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    border: 1px solid rgba(0, 255, 136, 0.6);
+    border-radius: 9px;
+    color: var(--genai-green);
+    background: rgba(0, 255, 136, 0.08);
+    box-shadow: 0 0 16px rgba(0, 255, 136, 0.15);
+    font-weight: 800;
+}
+
+.genai-academy-external {
+    flex: 0 0 auto;
+    padding: 4px 8px !important;
+    font-size: 10px !important;
+}
+
+.genai-academy-boundary-note {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-bottom: 1px solid var(--genai-border);
+    color: #94a3b8;
+    background: var(--genai-surface);
+    font-size: 9px;
+    line-height: 1.35;
+}
+
+.genai-academy-boundary-note .codicon {
+    color: var(--genai-green);
+}
+
+.genai-academy-frame {
+    flex: 1 1 auto;
+    width: 100%;
+    min-height: 0;
+    border: 0;
+    background: #090b10;
+}
+
+.genai-academy-external-only {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 28px;
+    text-align: center;
+}
+
+.genai-academy-external-only > .codicon {
+    color: var(--genai-blue);
+    font-size: 28px;
+}
+
+.genai-academy-external-only h3 {
+    margin: 14px 0 6px;
+}
+
+.genai-academy-external-only p {
+    max-width: 360px;
+    margin: 0 0 18px;
+    color: #94a3b8;
+    line-height: 1.55;
+}

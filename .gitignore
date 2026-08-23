@@ -1,0 +1,17 @@
+node_modules/
+.browser_modules/
+lib/
+src-gen/
+gen-webpack.config.js
+webpack.config.js
+esbuild.mjs
+applications/electron/gen-esbuild.*.mjs
+*.tsbuildinfo
+*.log
+.DS_Store
+.env
+.env.local
+.theia/
+plugins/
+applications/electron/resources/icons/generated/
+dist/

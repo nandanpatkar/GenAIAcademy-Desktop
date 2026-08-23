@@ -1,0 +1,26 @@
+{
+  "name": "genai-academy-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A secure Eclipse Theia + Electron desktop IDE for GenAI Academy.",
+  "license": "UNLICENSED",
+  "workspaces": [
+    "applications/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20 <25",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "build": "npm run build --workspace @genai-academy/desktop-extension && npm run build --workspace @genai-academy/desktop-app",
+    "build:extension": "npm run build --workspace @genai-academy/desktop-extension",
+    "build:app": "npm run build --workspace @genai-academy/desktop-app",
+    "clean": "npm run clean --if-present --workspaces",
+    "start": "npm run start --workspace @genai-academy/desktop-app",
+    "start:debug": "npm run start:debug --workspace @genai-academy/desktop-app",
+    "test": "npm run test --workspace @genai-academy/desktop-extension",
+    "verify": "npm run test && npm run build:app && node scripts/verify-desktop.mjs",
+    "typecheck": "npm run typecheck --workspace @genai-academy/desktop-extension"
+  }
+}
